@@ -30,7 +30,7 @@ codex mcp list
 
 Мы запускали эти команды 28 декабря 2026 года в Claude Code 2.1.358 и Codex 0.180.0. Claude Code показал, что сервер подключён. Codex сохранил его как включённый.
 
-Настройка для Claude, ChatGPT, Cursor и VS Code описана в [руководстве по MCP](https://docs.tronergy.io/docs/guides/mcp) (на английском). В любом другом клиенте, который принимает удалённый сервер по адресу (Streamable HTTP), укажите адрес выше без входа в аккаунт.
+Настройка для Claude, ChatGPT, Cursor и VS Code описана в [руководстве по MCP](https://docs.tronergy.io/ru/docs/guides/mcp). В любом другом клиенте, который принимает удалённый сервер по адресу (Streamable HTTP), укажите адрес выше без входа в аккаунт.
 
 ## Что спросить
 
@@ -61,7 +61,7 @@ codex mcp list
 | `prepare_energy_order` | Цена для одного адреса и ссылка на магазин. Заказ не создаётся |
 | `create_energy_order` | Создаёт неоплаченный заказ |
 | `get_energy_order` | Следит за заказом, пока энергия не придёт |
-| `report_energy_payment` | Сообщает нам, какая транзакция оплатила заказ. Деньги не двигает |
+| `report_energy_payment` | Сообщает нам, какая транзакция оплатила заказ. Сам инструмент ничего не платит |
 
 Цены старше 7 дней есть в открытых данных [tron-energy-price-history](https://github.com/Tronergy/tron-energy-price-history/blob/main/README.ru.md).
 
