@@ -1,6 +1,6 @@
 # TRON energy MCP server: order energy in an AI chat
 
-[中文](README.zh-CN.md)
+[中文](README.zh-CN.md) | [Русский](README.ru.md)
 
 An MCP server for TRON energy. In a chat, your assistant reads the live price, creates an unpaid order and shows you what to pay. You pay from your own wallet. No account and no API key. Address:
 

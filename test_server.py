@@ -20,9 +20,9 @@ def ask(method, params=None):
 
 
 class PublicServer(unittest.TestCase):
-    def test_both_pages_list_exactly_the_tools_of_the_server(self):
+    def test_every_page_list_exactly_the_tools_of_the_server(self):
         live = [tool["name"] for tool in ask("tools/list")["tools"]]
-        for page in ("README.md", "README.zh-CN.md"):
+        for page in ("README.md", "README.zh-CN.md", "README.ru.md"):
             named = re.findall(r"^\| `(\w+)` \|", (HERE / page).read_text(encoding="utf-8"), re.M)
             self.assertEqual(sorted(named), sorted(live), page)
 

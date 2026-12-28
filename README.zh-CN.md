@@ -1,6 +1,6 @@
 # TRON 能量 MCP 服务器：在 AI 聊天中订购能量
 
-[English](README.md)
+[English](README.md) | [Русский](README.ru.md)
 
 在 AI 聊天中订购 TRON（波场）能量的 MCP 服务器：查实时价格，创建未付款订单，再由你用自己的钱包付款。无需账户，也不需要 API 密钥。地址：
 
