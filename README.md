@@ -63,6 +63,8 @@ Keep up to 0.345 TRX for bandwidth, a separate fee. No tool asks for a private k
 | `get_energy_order` | Follows an order until the energy has arrived |
 | `report_energy_payment` | Tells us which transaction paid an order. Moves no money |
 
+For prices older than 7 days, see the open data in [tron-energy-price-history](https://github.com/Tronergy/tron-energy-price-history).
+
 ## Test
 
 ```sh
